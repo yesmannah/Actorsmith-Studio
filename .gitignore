@@ -1,0 +1,6 @@
+deps/
+*.pth
+*.ckpt
+__pycache__/
+library/
+dist/
